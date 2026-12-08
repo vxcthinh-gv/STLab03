@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+._*
+
+# Python & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# pytest & coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Môi trường ảo (nếu có)
+.venv/
+venv/
+
+# File tạm khi biên dịch LaTeX (nếu để file .tex trong repo)
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
