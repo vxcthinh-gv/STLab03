@@ -1,0 +1,42 @@
+[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[32m.[0m[31mF[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[31mF[0m[32m.[0m[31m           [100%][0m
+=================================== FAILURES ===================================
+[1m[31mE   assert 2 == 1[0m
+[1m[31m/Users/tony/Library/CloudStorage/CloudMounter-VõThịnh/HCMUS/Năm 4/Kì 1/KTPM/Lab3/stlab03/test_functions.py[0m:63: assert 2 == 1
+[1m[31mE   assert 2 == 1[0m
+[1m[31m/Users/tony/Library/CloudStorage/CloudMounter-VõThịnh/HCMUS/Năm 4/Kì 1/KTPM/Lab3/stlab03/test_functions.py[0m:63: assert 2 == 1
+[1m[31mE   Failed: DID NOT RAISE ValueError[0m
+[1m[31m/Users/tony/Library/CloudStorage/CloudMounter-VõThịnh/HCMUS/Năm 4/Kì 1/KTPM/Lab3/stlab03/test_parking_lot.py[0m:37: Failed: DID NOT RAISE ValueError
+[1m[31mE   assert 2 == 1[0m
+[1m[31m     +  where 2 = <parking_app.ParkingLot object at 0x10dc4b1d0>.occupied[0m
+[1m[31m     +    where <parking_app.ParkingLot object at 0x10dc4b1d0> = <test_parking_lot.TestReq09AlreadyInside object at 0x10dd8bd50>.lot[0m
+[1m[31m/Users/tony/Library/CloudStorage/CloudMounter-VõThịnh/HCMUS/Năm 4/Kì 1/KTPM/Lab3/stlab03/test_parking_lot.py[0m:147: assert 2 == 1
+[1m[31mE   assert 5000 == 55000[0m
+[1m[31m     +  where 5000 = <parking_app.ParkingLot object at 0x10dd13650>.revenue[0m
+[1m[31m     +    where <parking_app.ParkingLot object at 0x10dd13650> = <test_parking_lot.TestReq12LostTicket object at 0x10d5eaed0>.lot[0m
+[1m[31m/Users/tony/Library/CloudStorage/CloudMounter-VõThịnh/HCMUS/Năm 4/Kì 1/KTPM/Lab3/stlab03/test_parking_lot.py[0m:249: assert 5000 == 55000
+[1m[31mE   assert 30000 == 80000[0m
+[1m[31m     +  where 30000 = <parking_app.ParkingLot object at 0x10dd06450>.revenue[0m
+[1m[31m     +    where <parking_app.ParkingLot object at 0x10dd06450> = <test_parking_lot.TestReq12LostTicket object at 0x10dd61910>.lot[0m
+[1m[31m/Users/tony/Library/CloudStorage/CloudMounter-VõThịnh/HCMUS/Năm 4/Kì 1/KTPM/Lab3/stlab03/test_parking_lot.py[0m:257: assert 30000 == 80000
+[33m=============================== warnings summary ===============================[0m
+../../../../../../../../../../../opt/anaconda3/envs/ml_env/lib/python3.11/site-packages/anyio/pytest_plugin.py:14
+  /opt/anaconda3/envs/ml_env/lib/python3.11/site-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.11.11-final-0 _______________
+
+Coverage JSON written to file reports/v1/coverage.json
+- Generated html report: file:///Users/tony/Library/CloudStorage/CloudMounter-Vo%CC%83Thi%CC%A3nh/HCMUS/Na%CC%86m%204/Ki%CC%80%201/KTPM/Lab3/stlab03/reports/v1/pytest_report.html -
+[36m[1m=========================== short test summary info ============================[0m
+[31mFAILED[0m test_functions.py::[1mTestReq02ParkedHours::test_edge_time_boundaries[time_in2-time_out2-1][0m - assert 2 == 1
+[31mFAILED[0m test_functions.py::[1mTestReq02ParkedHours::test_edge_time_boundaries[time_in4-time_out4-1][0m - assert 2 == 1
+[31mFAILED[0m test_parking_lot.py::[1mTestReq06CanEnterAndCheckInValidation::test_negative_check_in_debt_at_limit_not_allowed[0m - Failed: DID NOT RAISE ValueError
+[31mFAILED[0m test_parking_lot.py::[1mTestReq09AlreadyInside::test_edge_check_in_duplicate_plate_preserves_occupied_and_time[0m - assert 2 == 1
+[31mFAILED[0m test_parking_lot.py::[1mTestReq12LostTicket::test_positive_lost_ticket_adds_surcharge_to_fee_and_revenue[0m - assert 5000 == 55000
+[31mFAILED[0m test_parking_lot.py::[1mTestReq12LostTicket::test_edge_lost_ticket_above_fee_cap[0m - assert 30000 == 80000
+[31m[31m[1m6 failed[0m, [32m56 passed[0m, [33m1 warning[0m[31m in 0.40s[0m[0m
